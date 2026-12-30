@@ -41,6 +41,9 @@ Scarica il repo come ZIP (pulsante **Code → Download ZIP**) e caricalo in *Imp
 ## Le altre skill di FaiCarriera
 - [Diritto costituzionale](https://github.com/faicarriera-com/skill-diritto-costituzionale)
 - [Diritto privato](https://github.com/faicarriera-com/skill-diritto-privato)
+- [Enti locali (TUEL)](https://github.com/faicarriera-com/skill-enti-locali)
+- [Pubblico impiego](https://github.com/faicarriera-com/skill-pubblico-impiego)
+- [Anticorruzione e trasparenza](https://github.com/faicarriera-com/skill-anticorruzione-trasparenza)
 - [Ragionamento logico](https://github.com/faicarriera-com/skill-ragionamento-logico)
 
 Trovi tutto su [github.com/faicarriera-com](https://github.com/faicarriera-com). Su [faicarriera.com](https://faicarriera.com/?utm_source=github&utm_medium=referral&utm_campaign=skill-diritto-amministrativo) trovi i bandi di concorso aggiornati, i [quiz di diritto amministrativo](https://faicarriera.com/quiz/diritto-amministrativo?utm_source=github&utm_medium=referral&utm_campaign=skill-diritto-amministrativo) e il tutor AI completo.
